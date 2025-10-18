@@ -1,0 +1,19 @@
+.link {
+  &:hover,
+  &:focus {
+    box-shadow: none;
+  }
+
+  &:focus-visible {
+    outline: none;
+  }
+}
+
+.dropDownItem {
+  padding: 0;
+  color: var(--color-light-100);
+
+  &:hover {
+    color: var(--color-accent-500);
+  }
+}
